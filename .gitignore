@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated sample PDFs and Gradio files
+sample_*.pdf
+flagged/
+.gradio/
+
+# OS
+.DS_Store
+Thumbs.db
